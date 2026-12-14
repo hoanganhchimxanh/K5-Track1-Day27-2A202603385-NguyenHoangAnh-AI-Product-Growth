@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Hoàng Anh
+- Mã học viên: 2A202603385
+- Lớp: K5 - Track 1
+- Bài đã chọn: C · Tổng đài AI đặt vé qua nền tảng phần mềm nhà xe
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · % nhà xe đã ký có cuộc gọi thật trong 30 ngày, hiện 14,3% (2/14 nhà xe trong 30 ngày; 60 ngày chỉ 28,6%), màu ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì L1 trong Khối 2 chỉ đạt 14,3% (< 30%) kéo dài suốt 60 ngày trên mẫu 14 nhà xe (≥ 5 nhà xe).
+- Tôi sẽ KHÔNG: Không lấy "số nhà xe đã ký" làm chỉ số tăng trưởng trong bất kỳ báo cáo nào và không ký thêm đối tác nền tảng bán vé mới khi khâu kích hoạt đang tắc.
